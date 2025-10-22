@@ -1,0 +1,35 @@
+html {
+  position: relative;
+  /* Essential for positioning the pseudo-element */
+  width: 100%;
+  /* Or a specific width */
+  height: 100%;
+  /* Or a specific height */
+  background-image: url('assets/moon.jpg');
+  /* Your image */
+  background-size: cover;
+  /* Adjust as needed */
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.main-window {
+  width: 1400px;
+  height: 650px;
+  background-color: rgb(147, 179, 248);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  color: #333;
+  /* Key properties for the hovering effect */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  /* Creates the shadow effect */
+  transition: all 0.3s ease-in-out;
+  /* Smooth transition for hover effects */
+}
