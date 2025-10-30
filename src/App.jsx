@@ -7,7 +7,7 @@ export default function App() {
   const [loading, setLoading] = useState(false);
 
   const api = {
-    key: "live_pdXpwo9IZFjhbH2x6ztkRwIa2v13FWb5tqZIFp30rsdTPmuKsKS9jaWRnsdWyeXk",
+    key: "key",
     base: "https://api.thecatapi.com/v1/images/search?has_breeds=1"
   };
 
